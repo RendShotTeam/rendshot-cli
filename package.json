@@ -1,0 +1,32 @@
+{
+  "name": "@rendshot/cli",
+  "version": "0.3.0",
+  "type": "module",
+  "description": "CLI for RendShot — HTML-to-image rendering and URL screenshots",
+  "keywords": ["rendshot", "screenshot", "html-to-image", "rendering", "cli"],
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "files": ["dist"],
+  "bin": {
+    "rendshot": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx watch src/index.ts",
+    "test": "vitest run --passWithNoTests",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "commander": "^13",
+    "@rendshot/sdk": "^0.3.0"
+  },
+  "devDependencies": {
+    "tsx": "^4",
+    "typescript": "^5",
+    "vitest": "^3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/RendShotTeam/rendshot-cli"
+  }
+}
